@@ -2,7 +2,7 @@ export function initAdshh(root,signal,lang,dict={}){
 const tr=s=>lang==="en"?(dict[s]||s):s;
 
 const cover=root.querySelector('#github-cover'),fallback=root.querySelector('.cover-fallback');
-if(matchMedia('(prefers-reduced-motion: reduce)').matches)cover.src='/assets/adshh-cover-still.webp';
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)cover.src='./assets/adshh-cover-still.webp';
 function loaded(){if(cover.naturalWidth>0){cover.parentElement.classList.add('loaded');if(fallback)fallback.hidden=true;}}
 cover.addEventListener('load',loaded);if(cover.complete)loaded();
 const d=root.querySelector('#lightbox');let opener,photoIndex=0;

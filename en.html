@@ -23955,11 +23955,11 @@ function renderCase(p) {
       return;
     }
     const shareURL = new URL(
-      "/projects/" +
+      "./projects/" +
         encodeURIComponent(p.id) +
         "/" +
         (document.documentElement.lang === "en" ? "en.html" : ""),
-      location.origin,
+      location.href,
     );
     const rev = window.PORTFOLIO_SOCIAL_VERSIONS?.[p.id];
     if (rev) shareURL.searchParams.set("v", rev);
@@ -26807,9 +26807,9 @@ route();
         return response[format]();
       };
       const [markup,lib,dict] = await Promise.all([
-        load("/assets/adshh-v6-case.html?v=69060702e279","text"),
-        import("/assets/adshh-v6-controller.js"),
-        lang === "en" ? load("/assets/adshh-v6-en.json","json") : Promise.resolve({})
+        load("./assets/adshh-v6-case.html?v=69060702e279","text"),
+        import("./assets/adshh-v6-controller.js"),
+        lang === "en" ? load("./assets/adshh-v6-en.json","json") : Promise.resolve({})
       ]);
       if (signal.aborted || location.hash !== "#project/adshh" || active !== state) return;
       const header = parent.querySelector(".case-header"), end = parent.querySelector(".contact-in-case");
@@ -26837,4 +26837,4 @@ route();
   mount();
 })();
 </script>
-<noscript><section style="padding:24px;max-width:1000px;margin:auto"><h2>Project directory</h2><ul><li><a href="/projects/adshh/en.html">AdShh</a></li><li><a href="/projects/barbershop/en.html">BARBERSHOP</a></li><li><a href="/projects/brand-vd/en.html">VD MONOGRAM</a></li><li><a href="/projects/colony/en.html">COLONY FORGE</a></li><li><a href="/projects/ctrl/en.html">CTRL</a></li><li><a href="/projects/exit-plan/en.html">EXIT PLAN</a></li><li><a href="/projects/food/en.html">FOOD DELIVERY UI</a></li><li><a href="/projects/kwork/en.html">KWORK / COVER</a></li><li><a href="/projects/lab-01/en.html">SHIFT</a></li><li><a href="/projects/lab-02/en.html">ARCHIVE</a></li><li><a href="/projects/lab-03/en.html">BUILD</a></li><li><a href="/projects/lab-04/en.html">TAKT</a></li><li><a href="/projects/lab-05/en.html">DONE</a></li><li><a href="/projects/lab-06/en.html">FILM</a></li><li><a href="/projects/lab-07/en.html">SILENCE</a></li><li><a href="/projects/lab-08/en.html">TRACE</a></li><li><a href="/projects/lab-09/en.html">ON THE SHELF</a></li><li><a href="/projects/lab-10/en.html">EVENTS</a></li><li><a href="/projects/landing-ad/en.html">LANDING / AD</a></li><li><a href="/projects/life-rpg/en.html">LIFE / RPG</a></li><li><a href="/projects/moet-deck/en.html">MOETREST</a></li><li><a href="/projects/moet/en.html">MOËT / VISUALS</a></li><li><a href="/projects/organic/en.html">ORGANIC TEXTURES</a></li><li><a href="/projects/personal-experiment/en.html">WARRIOR’S PATH</a></li><li><a href="/projects/riseflow/en.html">RISEFLOW</a></li><li><a href="/projects/shopel/en.html">SHOPEL</a></li><li><a href="/projects/skyeng/en.html">SKYENG / PROMO</a></li><li><a href="/projects/tour/en.html">TRAVEL WEBSITE</a></li><li><a href="/projects/veresnik/en.html">VERESNIK</a></li><li><a href="/projects/word-cards/en.html">EDITORIAL CARDS</a></li><li><a href="/projects/yandex-pet/en.html">PET DAY</a></li></ul></section></noscript></body></html>
+<noscript><section style="padding:24px;max-width:1000px;margin:auto"><h2>Project directory</h2><ul><li><a href="./projects/adshh/en.html">AdShh</a></li><li><a href="./projects/barbershop/en.html">BARBERSHOP</a></li><li><a href="./projects/brand-vd/en.html">VD MONOGRAM</a></li><li><a href="./projects/colony/en.html">COLONY FORGE</a></li><li><a href="./projects/ctrl/en.html">CTRL</a></li><li><a href="./projects/exit-plan/en.html">EXIT PLAN</a></li><li><a href="./projects/food/en.html">FOOD DELIVERY UI</a></li><li><a href="./projects/kwork/en.html">KWORK / COVER</a></li><li><a href="./projects/lab-01/en.html">SHIFT</a></li><li><a href="./projects/lab-02/en.html">ARCHIVE</a></li><li><a href="./projects/lab-03/en.html">BUILD</a></li><li><a href="./projects/lab-04/en.html">TAKT</a></li><li><a href="./projects/lab-05/en.html">DONE</a></li><li><a href="./projects/lab-06/en.html">FILM</a></li><li><a href="./projects/lab-07/en.html">SILENCE</a></li><li><a href="./projects/lab-08/en.html">TRACE</a></li><li><a href="./projects/lab-09/en.html">ON THE SHELF</a></li><li><a href="./projects/lab-10/en.html">EVENTS</a></li><li><a href="./projects/landing-ad/en.html">LANDING / AD</a></li><li><a href="./projects/life-rpg/en.html">LIFE / RPG</a></li><li><a href="./projects/moet-deck/en.html">MOETREST</a></li><li><a href="./projects/moet/en.html">MOËT / VISUALS</a></li><li><a href="./projects/organic/en.html">ORGANIC TEXTURES</a></li><li><a href="./projects/personal-experiment/en.html">WARRIOR’S PATH</a></li><li><a href="./projects/riseflow/en.html">RISEFLOW</a></li><li><a href="./projects/shopel/en.html">SHOPEL</a></li><li><a href="./projects/skyeng/en.html">SKYENG / PROMO</a></li><li><a href="./projects/tour/en.html">TRAVEL WEBSITE</a></li><li><a href="./projects/veresnik/en.html">VERESNIK</a></li><li><a href="./projects/word-cards/en.html">EDITORIAL CARDS</a></li><li><a href="./projects/yandex-pet/en.html">PET DAY</a></li></ul></section></noscript></body></html>

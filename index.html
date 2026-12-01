@@ -23955,11 +23955,11 @@ function renderCase(p) {
       return;
     }
     const shareURL = new URL(
-      "/projects/" +
+      "./projects/" +
         encodeURIComponent(p.id) +
         "/" +
         (document.documentElement.lang === "en" ? "en.html" : ""),
-      location.origin,
+      location.href,
     );
     const rev = window.PORTFOLIO_SOCIAL_VERSIONS?.[p.id];
     if (rev) shareURL.searchParams.set("v", rev);
@@ -26807,9 +26807,9 @@ route();
         return response[format]();
       };
       const [markup,lib,dict] = await Promise.all([
-        load("/assets/adshh-v6-case.html?v=69060702e279","text"),
-        import("/assets/adshh-v6-controller.js"),
-        lang === "en" ? load("/assets/adshh-v6-en.json","json") : Promise.resolve({})
+        load("./assets/adshh-v6-case.html?v=69060702e279","text"),
+        import("./assets/adshh-v6-controller.js"),
+        lang === "en" ? load("./assets/adshh-v6-en.json","json") : Promise.resolve({})
       ]);
       if (signal.aborted || location.hash !== "#project/adshh" || active !== state) return;
       const header = parent.querySelector(".case-header"), end = parent.querySelector(".contact-in-case");
@@ -26837,4 +26837,4 @@ route();
   mount();
 })();
 </script>
-<noscript><section style="padding:24px;max-width:1000px;margin:auto"><h2>Каталог проектов</h2><ul><li><a href="/projects/adshh/">AdShh</a></li><li><a href="/projects/barbershop/">BARBERSHOP</a></li><li><a href="/projects/brand-vd/">VD MONOGRAM</a></li><li><a href="/projects/colony/">COLONY FORGE</a></li><li><a href="/projects/ctrl/">CTRL</a></li><li><a href="/projects/exit-plan/">EXIT PLAN</a></li><li><a href="/projects/food/">FOOD DELIVERY UI</a></li><li><a href="/projects/kwork/">KWORK / COVER</a></li><li><a href="/projects/lab-01/">СМЕНА</a></li><li><a href="/projects/lab-02/">АРХИВ</a></li><li><a href="/projects/lab-03/">СБОРКА</a></li><li><a href="/projects/lab-04/">ТАКТ</a></li><li><a href="/projects/lab-05/">ГОТОВО</a></li><li><a href="/projects/lab-06/">ПЛЁНКА</a></li><li><a href="/projects/lab-07/">ТИШИНА</a></li><li><a href="/projects/lab-08/">СЛЕД</a></li><li><a href="/projects/lab-09/">НА ПОЛКЕ</a></li><li><a href="/projects/lab-10/">АФИША</a></li><li><a href="/projects/landing-ad/">LANDING / AD</a></li><li><a href="/projects/life-rpg/">ЖИЗНЬ / RPG</a></li><li><a href="/projects/moet-deck/">MOETREST</a></li><li><a href="/projects/moet/">MOЁT / VISUALS</a></li><li><a href="/projects/organic/">ORGANIC TEXTURES</a></li><li><a href="/projects/personal-experiment/">ПУТЬ ВОИНА</a></li><li><a href="/projects/riseflow/">RISEFLOW</a></li><li><a href="/projects/shopel/">SHOPEL</a></li><li><a href="/projects/skyeng/">SKYENG / PROMO</a></li><li><a href="/projects/tour/">TRAVEL WEBSITE</a></li><li><a href="/projects/veresnik/">ВЕРЕСНИК</a></li><li><a href="/projects/word-cards/">EDITORIAL CARDS</a></li><li><a href="/projects/yandex-pet/">PET DAY</a></li></ul></section></noscript></body></html>
+<noscript><section style="padding:24px;max-width:1000px;margin:auto"><h2>Каталог проектов</h2><ul><li><a href="./projects/adshh/">AdShh</a></li><li><a href="./projects/barbershop/">BARBERSHOP</a></li><li><a href="./projects/brand-vd/">VD MONOGRAM</a></li><li><a href="./projects/colony/">COLONY FORGE</a></li><li><a href="./projects/ctrl/">CTRL</a></li><li><a href="./projects/exit-plan/">EXIT PLAN</a></li><li><a href="./projects/food/">FOOD DELIVERY UI</a></li><li><a href="./projects/kwork/">KWORK / COVER</a></li><li><a href="./projects/lab-01/">СМЕНА</a></li><li><a href="./projects/lab-02/">АРХИВ</a></li><li><a href="./projects/lab-03/">СБОРКА</a></li><li><a href="./projects/lab-04/">ТАКТ</a></li><li><a href="./projects/lab-05/">ГОТОВО</a></li><li><a href="./projects/lab-06/">ПЛЁНКА</a></li><li><a href="./projects/lab-07/">ТИШИНА</a></li><li><a href="./projects/lab-08/">СЛЕД</a></li><li><a href="./projects/lab-09/">НА ПОЛКЕ</a></li><li><a href="./projects/lab-10/">АФИША</a></li><li><a href="./projects/landing-ad/">LANDING / AD</a></li><li><a href="./projects/life-rpg/">ЖИЗНЬ / RPG</a></li><li><a href="./projects/moet-deck/">MOETREST</a></li><li><a href="./projects/moet/">MOЁT / VISUALS</a></li><li><a href="./projects/organic/">ORGANIC TEXTURES</a></li><li><a href="./projects/personal-experiment/">ПУТЬ ВОИНА</a></li><li><a href="./projects/riseflow/">RISEFLOW</a></li><li><a href="./projects/shopel/">SHOPEL</a></li><li><a href="./projects/skyeng/">SKYENG / PROMO</a></li><li><a href="./projects/tour/">TRAVEL WEBSITE</a></li><li><a href="./projects/veresnik/">ВЕРЕСНИК</a></li><li><a href="./projects/word-cards/">EDITORIAL CARDS</a></li><li><a href="./projects/yandex-pet/">PET DAY</a></li></ul></section></noscript></body></html>
