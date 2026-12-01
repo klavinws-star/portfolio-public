@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" role="img" aria-label="Авторская иллюстрация: HOSPITALITY">
+ <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263238"/><stop offset=".6" stop-color="#111b21"/><stop offset="1" stop-color="#0a1117"/></linearGradient><radialGradient id="glow"><stop stop-color="#b98969" stop-opacity=".25"/><stop offset="1" stop-color="#b98969" stop-opacity="0"/></radialGradient><linearGradient id="line" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#98775e"/><stop offset=".55" stop-color="#f3c8a5"/><stop offset="1" stop-color="#a5bbc0"/></linearGradient></defs>
+ <rect width="800" height="380" rx="22" fill="url(#bg)"/><circle cx="410" cy="184" r="265" fill="url(#glow)"/><path d="M25 26H775M25 354H775" stroke="#d9b89b" opacity=".15"/>
+ <g fill="none" stroke="url(#line)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m395 112 89 67-89 69-89-69zM306 179l89-67m0 136v-136M306 179l89 69M395 112l89 67"/><path d="M333 179h124M395 141v83"/></g>
+ 
+ </svg>
