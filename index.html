@@ -23038,6 +23038,24 @@ html[data-v62] #home .hero-aside .hero-links > a.hero-github-cta:hover{border-co
 
 #home .hero-aside .hero-links > a.hero-github-cta::after{content:none!important;display:none!important}
 @media(max-width:650px){#home .hero-github-cta .hero-github-mark{width:28px;height:28px}#home .hero-github-cta .hero-github-copy{border:0;padding-left:0!important}#home .hero-github-cta small{display:none!important}#home .hero-github-cta .hero-github-arrow{width:16px}}
+
+/* Place GitHub on the right of the existing resume, without resizing either left-hand action. */
+@media (min-width: 651px) {
+  #home .hero-aside {container:heroActions / inline-size}
+  @container heroActions (min-width: 292px) {
+    html[data-v62] #home .hero-aside .hero-links {display:grid!important;grid-template-columns:max-content minmax(0,1fr)!important;justify-items:start;gap:9px!important}
+    #home .hero-aside .hero-links > a:first-child {grid-column:1;grid-row:1}
+    #home .hero-aside .hero-links > a.v33-resume-cta {grid-column:1;grid-row:2}
+    html[data-v62] #home .hero-aside .hero-links > a.hero-github-cta {grid-column:2;grid-row:2;width:100%!important;max-width:172px!important;min-width:0!important;grid-template-columns:28px minmax(0,1fr) 15px!important;gap:5px!important;padding:7px 6px!important}
+    #home .hero-github-cta .hero-github-mark {width:28px;height:28px}
+    #home .hero-github-cta .hero-github-mark svg {width:18px!important;height:18px!important}
+    #home .hero-github-cta .hero-github-copy {padding-left:4px!important;gap:2px}
+    #home .hero-github-cta small {font-size:9px!important}
+    #home .hero-github-cta .hero-github-arrow {width:15px}
+    #home .hero-aside .hero-links > a.v33-quiet-link {grid-column:1;grid-row:3;margin-right:0!important}
+  }
+}
+@media (max-width:650px){html[data-v62] #home .hero-aside .hero-links > a.hero-github-cta{grid-column:2!important}}
 </style>
 <meta name="description" content="Портфолио: 31 проект, веб-разработка, дизайн интерфейсов и AI-assisted разработка. Кейсы, профессиональный опыт и контакты.">
 <meta name="robots" content="index, follow, max-image-preview:large">
